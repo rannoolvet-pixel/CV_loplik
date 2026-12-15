@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minu CV</title>
+ <script src="https://kit.fontawesome.com/9f17e8df5f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <h1><span id="fNameSpan"></span><%= person.eesnimi %></span> <span id="lNameSpan"><%= person.perekonnanimi %></span></h1>
+<p>Vanus: <span id="ageSpan"><%= person.vanus %></span> | <span id="emailSpan"><%= person.gmail %></span> |  <span id="numberSpan"><%= person.number %></span></p>
+
+  <div class="Image-container">
+    <div class="profile-Image">
+      <img src="Images/1.jpg" alt="profile pic" width="200">
+    </div>
+
+  </div>
+  <hr>
+
+  <h2>Oskused</h2>
+  <ul>
+    <li>Skill 1</li>
+    <li>Skill 2</li>
+    <li>Skill 3</li>
+    <li>Skill 4</li>
+    <li>Skill 5</li>
+  </ul>
+
+  <h2>Töökogemus</h2>
+  <ol>
+    <li>
+      <strong>Job 1</strong>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit possimus aliquam officia tenetur quidem doloremque.</p>
+    </li>
+    <li>
+      <strong>Job 2</strong>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit possimus aliquam officia tenetur quidem doloremque.</p>
+    </li>
+    <li>
+      <strong>Job 3</strong>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit possimus aliquam officia tenetur quidem doloremque.</p>
+    </li>
+  </ol>
+
+  <!-- Haridus -->
+  <h2>Haridus</h2>
+  <ol>
+    <li>
+      <strong>School 1</strong>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+    </li>
+    <li>
+      <strong>School 2</strong>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+    </li>
+  </ol>
+
+  <footer>
+    <hr>
+    <p>2026 &copy;</p>
+  </footer>
+
+  <script src="person.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
